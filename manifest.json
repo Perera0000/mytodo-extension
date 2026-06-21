@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "මගේ To-Do List එක",
+    "version": "1.0",
+    "description": "ලේසියෙන්ම වැඩ ලියාගන්න පුළුවන් Extension එකක්.",
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "To-Do List"
+    },
+    "permissions": [
+        "storage"
+    ]
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <style>
+        body {
+            width: 250px;
+            font-family: Arial, sans-serif;
+            padding: 10px;
+            background-color: #f9f9f9;
+        }
+
+        input {
+            width: 65%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        button {
+            padding: 8px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #218838;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-top: 15px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <h3>මගේ වැඩ ලැයිස්තුව 📌</h3>
+    <input type="text" id="taskInput" placeholder="වැඩක් ඇතුලත් කරන්න...">
+    <button id="addBtn">එකතු කරන්න</button>
+    <ul id="taskList"></ul>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
